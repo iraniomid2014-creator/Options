@@ -52,11 +52,6 @@ function computeCoveredCall({ premium, base, strike, days, fee }) {
   };
 }
 
-// Payoff at expiry for underlying price sT (same formula as computeCoveredCall).
-function payoffAtExpiry({ premium, base, strike, fee }, sT) {
-  return premium + Math.min(sT, strike) - base * (1 + fee / 100);
-}
-
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { computeCoveredCall, payoffAtExpiry, fmt, toEnglishDigits };
+  module.exports = { computeCoveredCall, fmt, toEnglishDigits };
 }

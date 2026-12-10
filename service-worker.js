@@ -1,4 +1,4 @@
-const CACHE_NAME = "covered-call-v4";
+const CACHE_NAME = "covered-call-v5";
 const ASSETS = [
   "./",
   "./index.html",
